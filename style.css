@@ -1,0 +1,39 @@
+header {
+    border-bottom: 1px solid gray;
+    background: black;
+    padding: .5rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    
+    h2{
+        font-size: 1.5rem;
+        font-weight: 600;
+        color:white;
+
+    }
+}
+
+
+nav {
+
+    align-items: center;
+    gap: 1rem;
+    display: flex;
+}
+
+a {
+    text-decoration: none;
+    color:darkgray;
+    font-weight:500;
+
+    &:hover, &:focus{
+        color:darkblue;
+        outline:none;
+    }
+
+}
+
+
+
